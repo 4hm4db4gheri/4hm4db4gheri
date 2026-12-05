@@ -168,6 +168,5 @@ A story-driven **2D pixel-art platformer about rumination**: getting stuck in a 
 ---
 
 <p align="center">
-  <i>"Every game starts as a bad prototype. Ship it anyway."</i> 🎯<br/><br/>
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00b4d8,50:5b2a5e,100:1a1033&height=110&section=footer" width="100%"/>
 </p>
