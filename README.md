@@ -1,6 +1,6 @@
 <!-- Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1033,50:5b2a5e,100:00b4d8&height=200&section=header&text=Ahmad%20Bagheri&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Game%20Developer%20%E2%80%A2%20Unity%20%2F%20C%23%20%E2%80%A2%20XR%20%26%20AI%20Agents&descAlignY=58&descSize=18&animation=fadeIn" alt="Ahmad Bagheri — Game Developer" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1033,50:5b2a5e,100:00b4d8&height=200&section=header&text=Ahmad%20Bagheri&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Game%20Developer%20%E2%80%A2%20Unity%20%2F%20C%23%20%E2%80%A2%20XR%20and%20AI%20Agents&descAlignY=58&descSize=18&animation=fadeIn" alt="Ahmad Bagheri — Game Developer" width="100%"/>
 </p>
 
 <p align="center">
@@ -125,8 +125,8 @@ player:
 ## 📊 Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=4hm4db4gheri&show_icons=true&hide_border=true&bg_color=1a1033&title_color=00b4d8&icon_color=c86bfa&text_color=e0e0e0&count_private=true" alt="GitHub stats"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=4hm4db4gheri&layout=compact&hide_border=true&bg_color=1a1033&title_color=00b4d8&text_color=e0e0e0&langs_count=6" alt="Top languages"/>
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=4hm4db4gheri&theme=radical&bg_color=1a1033&border_color=1a1033&title_color=00b4d8&text_color=e0e0e0&icon_color=c86bfa&chart_color=00b4d8" alt="GitHub stats"/>
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=4hm4db4gheri&theme=radical&bg_color=1a1033&border_color=1a1033&title_color=00b4d8&text_color=e0e0e0&icon_color=c86bfa&chart_color=00b4d8" alt="Most used languages"/>
 </p>
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=4hm4db4gheri&hide_border=true&background=1A1033&ring=00B4D8&fire=C86BFA&currStreakLabel=00B4D8&sideLabels=E0E0E0&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=9E9E9E" alt="Streak"/>
