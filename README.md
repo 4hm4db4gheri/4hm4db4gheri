@@ -26,8 +26,7 @@ player:
   class: Game Developer (Unity / C#)
   guild: Computer Engineering @ Shahid Beheshti University, Tehran
   side_quests: [Game Design, XR, AI Agents, Serious Games]
-  current_quest: "B.Sc. final project — a serious game about rumination"
-  party_role: Teaching Unity & Git at SBU GameLab 🧪
+  current_quest: "Unloop — my B.Sc. final project, a serious game about rumination"
   languages: [Persian, English]
 ```
 
@@ -39,6 +38,33 @@ player:
 ---
 
 ## 🏆 Featured Games
+
+### ∞ Unloop
+<sub><b>B.Sc. final project · Blue Raven Studio · in development</b></sub>
+
+<p align="center">
+  <img src="assets/unloop-title.png" alt="Unloop title card" width="100%"/>
+</p>
+
+A story-driven **2D pixel-art platformer about rumination**: getting stuck in a loop of thoughts, and finding the way out. It has Celeste-style movement (dash, wall climb, grappling hook, double jump, sword), **five stages** with branching paths and keys to collect, and a different kind of **boss** at the end of each stage. One is a breathing-exercise rhythm fight, another a meteor shower where some meteors speak the player's own thoughts. Every system ships with its own tuner, report and playtest tools.
+
+<table>
+  <tr>
+    <td width="33%"><img src="assets/blue-raven.png" alt="Blue Raven Studio logo"/></td>
+    <td width="33%"><img src="assets/unloop-volcano.webp" alt="Stage 4: the volcano"/></td>
+    <td width="33%"><img src="assets/unloop-meteor-boss.webp" alt="Stage 5 boss: the meteor shower"/></td>
+  </tr>
+</table>
+
+<p>
+  <img src="https://img.shields.io/badge/Unity_6-000?logo=unity&logoColor=white"/>
+  <img src="https://img.shields.io/badge/C%23-512BD4?logo=dotnet&logoColor=white"/>
+  <img src="https://img.shields.io/badge/LDtk-levels-FFCC00"/>
+  <img src="https://img.shields.io/badge/Serious_Game-Mental_Health-5b2a5e"/>
+  <img src="https://img.shields.io/badge/Persian_%2F_English-RTL-00B4D8"/>
+</p>
+
+<br/>
 
 <table>
   <tr>
@@ -86,7 +112,7 @@ player:
 | 🍬 [**Cut the Rope**](https://github.com/4hm4db4gheri/Cut-the-Rope) | Clone that taught me physics joints | Unity · C# |
 | 🐤 [**Flappy Bird**](https://github.com/4hm4db4gheri/Flappy-Bird) | My first complete game ❤️ | Unity · C# |
 
-🚧 **In development:** a *serious game* for rumination (B.Sc. final project) and *True Promise*, an arcade idle game for mobile.
+🚧 **Also in development:** *True Promise*, an arcade idle game for mobile.
 
 <details>
 <summary><b>🧰 Non-game side quests</b></summary>
